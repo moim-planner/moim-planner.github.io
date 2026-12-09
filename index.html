@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Moim Planner · group outings</title>
+    <link rel="stylesheet" href="styles.css">
+    <script type="module" src="script.js"></script>
+    <script type="module" src="site.js"></script>
+  </head>
+  <body>
+    <header><a class="brand" href="./">moim <span>planner</span></a><nav><a href="#plan">Plan</a><a href="#assistant">Assistant</a></nav></header>
+    <main>
+      <section class="intro">
+        <p class="eyebrow">A demo caller site</p>
+        <h1>Plan the night.<br>Let a trusted tool do the math.</h1>
+        <p>This planner has no bill calculator of its own. Its agent finds toolgiv on the open agentic web, asks your permission, and runs toolgiv's reviewed Group Treasurer. Only head counts and amounts leave this page.</p>
+      </section>
+      <section id="plan" class="plan">
+        <div>
+          <h2 id="plan-title">Plan</h2>
+          <p id="plan-date" class="muted"></p>
+          <p id="members" class="members"></p>
+          <h3>Rounds</h3>
+          <ul id="rounds" class="rounds"></ul>
+        </div>
+        <div class="settle">
+          <h3>Settlement</h3>
+          <div id="settlement" aria-live="polite"></div>
+        </div>
+      </section>
+      <section id="assistant" class="assistant" aria-labelledby="assistant-heading">
+        <h2 id="assistant-heading">Planner assistant</h2>
+        <p>Try “Settle up tonight's bill.”</p>
+        <p class="assistant-note">Your messages and this page's data go to the LLM provider you choose in the settings below. Before contacting another site, the assistant asks you.</p>
+        <p class="free-tip"><b>Free to try:</b> create a free Groq key at <a href="https://console.groq.com/keys" target="_blank" rel="noopener">console.groq.com/keys</a>, open <b>⚙ AI model settings</b> below, pick <b>Groq</b>, paste the key and select <b>Save and start</b>. Free tiers can be busy; the assistant waits and retries. With a free Groq key, one settlement usually takes 1–2 minutes.</p>
+        <p id="assistant-status" role="status">Connecting the assistant… If this message stays, the assistant could not load.</p>
+        <div id="agent-app">
+          <div data-ns-slot="header"></div>
+          <div class="assistant-tools">
+            <div data-ns-slot="agents"></div>
+            <details class="assistant-settings"><summary>⚙ AI model settings</summary><div data-ns-slot="settings"></div></details>
+          </div>
+          <div data-ns-slot="chat"></div>
+        </div>
+      </section>
+    </main>
+    <footer><p>Moim Planner is a demo caller site for the toolgiv agent shelf. Sample data; no money moves.</p></footer>
+  </body>
+</html>

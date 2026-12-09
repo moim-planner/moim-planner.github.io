@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "moim_planner",
+      "front_man": "moim_planner_assistant",
+      "aliases": [
+        "moim_planner",
+        "moim_planner_assistant"
+      ],
+      "url": "moim_planner"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "networks": [
+    {
+      "name": "moim_planner"
+    }
+  ],
+  "actions": {
+    "version": 1
+  }
+}
